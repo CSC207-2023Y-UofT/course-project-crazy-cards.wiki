@@ -1,1 +1,1 @@
-Welcome to the course-project-crazy-cards wiki!
+Welcome to the Crazy Cards wiki!
